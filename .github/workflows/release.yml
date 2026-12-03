@@ -1,0 +1,94 @@
+name: Portable Release (Windows & Linux)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to publish (e.g. v0.2.0)'
+        required: true
+        default: 'v0.2.0'
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-linux-portable:
+    name: Build Linux x86_64 Portable
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build release binary
+        run: cargo build --release --locked
+      - name: Package portable tar.gz
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="${{ github.event.inputs.tag }}"
+          fi
+          STAGE="diskguard-${TAG}-linux-x86_64-portable"
+          mkdir -p "$STAGE"
+          cp target/release/diskguard README.md LICENSE CHANGELOG.md "$STAGE/"
+          chmod 755 "$STAGE/diskguard"
+          tar -czf "${STAGE}.tar.gz" "$STAGE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-portable
+          path: "diskguard-*-linux-x86_64-portable.tar.gz"
+
+  build-windows-portable:
+    name: Build Windows x86_64 Portable
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build release binary
+        run: cargo build --release --locked
+      - name: Package portable zip
+        shell: pwsh
+        run: |
+          $Tag = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ github.event.inputs.tag }}" } else { "${{ github.ref_name }}" }
+          $Stage = "diskguard-$Tag-windows-x86_64-portable"
+          New-Item -ItemType Directory -Force -Path $Stage | Out-Null
+          Copy-Item target\release\diskguard.exe, README.md, LICENSE, CHANGELOG.md -Destination $Stage
+          Compress-Archive -Path $Stage -DestinationPath "$Stage.zip" -Force
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-portable
+          path: "diskguard-*-windows-x86_64-portable.zip"
+
+  publish-release:
+    name: Publish GitHub Release Assets
+    needs: [build-linux-portable, build-windows-portable]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+      - name: Generate SHA256SUMS and upload to Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="${{ github.event.inputs.tag }}"
+          fi
+          cd release-assets
+          sha256sum diskguard-*.zip diskguard-*.tar.gz > SHA256SUMS.txt
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" diskguard-*.zip diskguard-*.tar.gz SHA256SUMS.txt --clobber
+          else
+            gh release create "$TAG" diskguard-*.zip diskguard-*.tar.gz SHA256SUMS.txt \
+              --verify-tag \
+              --title "DiskGuard $TAG (Portable Windows & Linux)" \
+              --notes "Standalone portable archives for Windows x86_64 (.zip) and Linux x86_64 (.tar.gz) with SHA-256 verification."
+          fi

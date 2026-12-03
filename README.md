@@ -17,6 +17,7 @@ Cross-platform SSD margin guardian, deduplicated storage analyzer, real-time dis
 hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 12-tool AI MCP server.
 </h3>
 
+[Installation](#-installation--portable-release) ·
 [Highlights](#-highlights) ·
 [7 TUI Tabs](#-7-interactive-tui-tabs) ·
 [Themes](#-adaptive-rgb-gradient-themes) ·
@@ -31,7 +32,7 @@ hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 1
 
 > [!CAUTION]
 > **PROPRIETARY SOFTWARE — ALL RIGHTS RESERVED.**
-> Unauthorized copying, independent reuse, redistribution, or AI/ML training of this code, architecture, or concept is strictly prohibited. GitHub **forks and Pull Requests** are permitted **solely** to propose upstream improvements for owner review; see [`LICENSE`](LICENSE).
+> Unauthorized copying, modification, redistribution, independent reuse, or AI/ML training of this code, architecture, or concept is strictly prohibited. Execution of unmodified official release binaries is permitted solely for personal use, and GitHub **forks & Pull Requests** are allowed exclusively to propose upstream improvements for owner review; see [`LICENSE`](LICENSE).
 
 ---
 
@@ -50,6 +51,44 @@ hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 1
 ```
 
 </details>
+
+---
+
+## ◈ Installation & Portable Release
+
+No Git clone or Rust toolchain needed — install the latest official release with a single command (SHA-256 verified) or download the standalone portable archive.
+
+### One-Command Install
+
+**Windows (PowerShell — no Admin required):**
+```powershell
+irm https://raw.githubusercontent.com/simonvargasz/diskguard/main/scripts/install.ps1 | iex
+```
+*Installs `diskguard.exe` into `%LOCALAPPDATA%\Programs\DiskGuard` and adds it to your User `PATH`.*
+
+**Linux / WSL (x86_64):**
+```bash
+curl -fsSL https://raw.githubusercontent.com/simonvargasz/diskguard/main/scripts/install.sh | bash
+```
+*Installs `diskguard` into `~/.local/bin`.*
+
+### Portable Release (Zero Installation — Unzip & Run)
+
+Download directly from [**GitHub Releases (`v0.2.0`)**](https://github.com/simonvargasz/diskguard/releases/latest):
+
+| Platform | Portable Archive | Contents |
+|---|---|---|
+| **Windows (`x86_64`)** | [`diskguard-v0.2.0-windows-x86_64-portable.zip`](https://github.com/simonvargasz/diskguard/releases/latest/download/diskguard-v0.2.0-windows-x86_64-portable.zip) | Single static `diskguard.exe`, `README.md`, `LICENSE`, `CHANGELOG.md` |
+| **Linux (`x86_64`)** | [`diskguard-v0.2.0-linux-x86_64-portable.tar.gz`](https://github.com/simonvargasz/diskguard/releases/latest/download/diskguard-v0.2.0-linux-x86_64-portable.tar.gz) | Standalone `diskguard` binary, `README.md`, `LICENSE`, `CHANGELOG.md` |
+| **Checksums** | [`SHA256SUMS.txt`](https://github.com/simonvargasz/diskguard/releases/latest/download/SHA256SUMS.txt) | SHA-256 verification digests for all portable packages |
+
+```powershell
+# Launch interactive TUI
+diskguard
+
+# Optional language / disk / theme overrides
+diskguard --lang es --theme crimson-dark
+```
 
 ## ◈ Highlights
 
@@ -142,7 +181,7 @@ Run DiskGuard as a `stdio` JSON-RPC 2.0 MCP server via `diskguard mcp` (compatib
 {
   "mcpServers": {
     "diskguard": {
-      "command": "%USERPROFILE%\\.cargo\\bin\\diskguard-mcp.exe",
+      "command": "diskguard",
       "args": ["mcp"]
     }
   }
@@ -228,8 +267,9 @@ diskguard guard --json
 **Copyright (c) 2026 Simon Vargas (`simonvargasz`). All Rights Reserved.**
 
 This repository, its source code, architecture, and underlying design/concept are **proprietary and closed-source copyright**:
-- You may **not** copy, clone for independent use, redistribute, sell, deploy, create standalone derivatives, or reuse any part of this repository or idea without express written permission signed by the Copyright Holder.
+- You may **not** copy, clone for independent use, redistribute, sell, create standalone derivatives, or reuse any part of this repository, release binary, or idea without express written permission signed by the Copyright Holder.
 - Scraping, indexing, or using any part of this repository for **AI or machine learning training** is strictly prohibited.
+- **Official Binaries (Personal Use):** Unmodified official binaries downloaded from [GitHub Releases](https://github.com/simonvargasz/diskguard/releases) may be executed solely for personal, non-commercial use on your own devices.
 - **Supervised Contributions (Forks & PRs):** Forking on GitHub and running local builds/tests is allowed **strictly** to prepare and submit Pull Requests back to `simonvargasz/diskguard` under the Copyright Holder's review, subject to the contribution terms in [`LICENSE`](LICENSE).
 
 See the full binding license in [`LICENSE`](LICENSE). Licensing inquiries: `simon.vargas@usm.cl`.

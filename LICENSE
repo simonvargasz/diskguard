@@ -16,28 +16,34 @@ are STRICTLY PROHIBITED from engaging in any of the following actions, in whole
 or in part, directly or indirectly, for commercial or non-commercial purposes:
   (a) Copying, duplicating, cloning for reuse, mirroring, or reproducing the
       Software, its architecture, or its underlying concept/design;
-  (b) Downloading, compiling, installing, running, or deploying the Software or
-      any fork thereof for independent personal, internal, or production use;
-  (c) Modifying, adapting, translating, reverse-engineering, decompiling, or
-      creating standalone, competing, or independent derivative works based
-      upon the Software;
-  (d) Distributing, redistributing, publishing, hosting externally, selling,
-      leasing, renting, lending, or sublicensing the Software or any fork;
-  (e) Incorporating any portion of the Software or its design into another
-      product, library, tool, service, or codebase.
+  (b) Copying, mirroring, modifying, reverse-engineering, decompiling,
+      disassembling, or creating standalone, competing, or independent
+      derivative works based upon the Software or its release binaries;
+  (c) Distributing, redistributing, publishing, re-hosting, bundling, selling,
+      leasing, renting, lending, or sublicensing the Software, any fork, or
+      any release binary;
+  (d) Deploying or incorporating any portion of the Software or its design into
+      another product, library, commercial service, or codebase.
 
-2. LIMITED EXCEPTION FOR GITHUB FORKS AND PULL REQUEST CONTRIBUTIONS
-Notwithstanding Section 1, the Copyright Holder grants a strictly limited,
-non-exclusive, revocable permission SOLELY to:
-  (a) Fork this repository on GitHub (github.com/simonvargasz/diskguard), and
-  (b) Clone, compile, run, and test that fork locally EXCLUSIVELY to the
-      extent strictly necessary to develop, verify, and submit Pull Requests
-      to `simonvargasz/diskguard` for review by the Copyright Holder.
+2. LIMITED EXCEPTIONS (PERSONAL BINARY USE & GITHUB FORK / PR CONTRIBUTIONS)
+Notwithstanding Section 1, the Copyright Holder grants strictly limited,
+non-exclusive, revocable permissions SOLELY for the following two purposes:
 
-This limited exception grants NO right whatsoever to use, execute in
-production, distribute, publish independently, commercialize, or retain a fork
-for any purpose other than contributing improvements back to the upstream
-repository under the Copyright Holder's review.
+  (A) Official Unmodified Release Binaries (Personal Use Only):
+      End users may download and execute unmodified official release binaries
+      distributed directly by the Copyright Holder via the official Releases
+      page (github.com/simonvargasz/diskguard/releases) and official install
+      scripts solely for personal, non-commercial use on their own devices.
+      This grants NO right to redistribute, mirror, modify, decompile, or
+      commercially use those binaries.
+
+  (B) GitHub Forks and Pull Request Contributions:
+      Contributors may fork this repository on GitHub
+      (github.com/simonvargasz/diskguard) and clone, compile, run, and test
+      that fork locally EXCLUSIVELY to develop, verify, and submit Pull
+      Requests back to `simonvargasz/diskguard` for review by the Copyright
+      Holder. This grants NO right to deploy, distribute, publish
+      independently, commercialize, or retain a fork for any other purpose.
 
 3. CONTRIBUTION REVIEW AND OWNERSHIP OF PULL REQUESTS
 All Pull Requests are reviewed and accepted or rejected at the sole discretion
@@ -60,7 +66,7 @@ without prior express written authorization from the Copyright Holder.
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
 "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL
 THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
-ARISING FROM ANY ACCESS TO OR USE OF THE SOFTWARE.
+ARISING FROM ACCESS TO OR USE OF THE SOFTWARE.
 
 6. LICENSING INQUIRIES
 For commercial licensing or written permission requests, contact:
@@ -69,8 +75,10 @@ Simon Vargas — simon.vargas@usm.cl
 ------------------------------------------------------------------------------
 AVISO INFORMATIVO EN ESPAÑOL (prevalece el texto legal en inglés anterior):
 Todos los derechos reservados. Queda estrictamente prohibido copiar, duplicar,
-reproducir, comercializar o reutilizar este código, arquitectura o concepto, así
-como crear proyectos independientes o entrenar sistemas de IA/ML con este
-repositorio sin autorización escrita del titular. Se autoriza únicamente hacer
-fork en GitHub y compilar/probar localmente con el fin exclusivo de enviar Pull
-Requests al repositorio oficial bajo revisión y aprobación del autor.
+reproducir, redistribuir, comercializar o reutilizar este código, arquitectura
+o concepto, así como crear obras derivadas o entrenar sistemas de IA/ML con
+este repositorio sin autorización escrita del titular. Se autoriza únicamente:
+(1) descargar y ejecutar los binarios oficiales sin modificar publicados en
+GitHub Releases para uso personal y no comercial en dispositivos propios, y
+(2) hacer fork en GitHub y compilar/probar localmente exclusivamente para
+enviar Pull Requests al repositorio oficial bajo revisión del autor.
