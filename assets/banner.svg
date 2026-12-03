@@ -46,24 +46,23 @@
   <circle cx="98" cy="64" r="5" fill="#34D399"/>
   <text x="122" y="68" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">diskguard --tui --mcp --json</text>
 
-  <!-- Proprietary badge top right inside card -->
-  <rect x="936" y="51" width="206" height="24" rx="12" fill="#2A1219" stroke="#E11D48" stroke-width="1"/>
-  <text x="1039" y="67" text-anchor="middle" fill="#FDA4AF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">PROPRIETARY · ALL RIGHTS RESERVED</text>
-
   <!-- Hero title -->
-  <text x="64" y="138" fill="url(#logoGrad)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="56" font-weight="800" letter-spacing="2">◈ DISKGUARD</text>
+  <text x="64" y="132" fill="url(#logoGrad)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="54" font-weight="800" letter-spacing="2">◈ DISKGUARD</text>
 
   <!-- Version pill -->
-  <rect x="498" y="99" width="84" height="28" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
-  <text x="540" y="118" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">v0.2.0</text>
+  <rect x="492" y="94" width="84" height="28" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="534" y="113" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">v0.2.0</text>
 
-  <!-- Subtitle -->
-  <text x="64" y="174" fill="#ECF2F8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18.5" font-weight="500">
-    Cross-Platform SSD Margin Monitor · Real-Time Disk I/O &amp; Folder Task Viewer · Hardware Diagnostics · 12-Tool AI MCP Server
+  <!-- Two-line subtitle safely clear of the right gauge card (x=836) -->
+  <text x="64" y="164" fill="#ECF2F8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500">
+    Cross-Platform SSD Margin Monitor &amp; Deduplicated Storage Analyzer
+  </text>
+  <text x="64" y="188" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" font-weight="400">
+    Real-Time Disk I/O · Folder Task Viewer · Hardware Diagnostics · 12-Tool AI MCP
   </text>
 
   <!-- Mini visual gauge / sparkline card on right side -->
-  <g transform="translate(836, 94)">
+  <g transform="translate(836, 92)">
     <rect x="0" y="0" width="306" height="92" rx="10" fill="#0C111D" stroke="#3A4760" stroke-width="1"/>
     <text x="16" y="23" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">NVMe SSD · MARGIN 15% TARGET · LIVE I/O</text>
     <!-- Gradient margin bar -->
@@ -78,7 +77,7 @@
   </g>
 
   <!-- Feature chips row -->
-  <g transform="translate(64, 214)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+  <g transform="translate(64, 218)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
     <rect x="0" y="0" width="112" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.65"/>
     <text x="56" y="20" text-anchor="middle" fill="#7DD3FC">100% Rust</text>
 
@@ -98,6 +97,6 @@
     <text x="791" y="20" text-anchor="middle" fill="#A7F3D0">Strictly Neutral</text>
 
     <rect x="882" y="0" width="196" height="32" rx="8" fill="#1E293B" stroke="#94A3B8" stroke-opacity="0.5"/>
-    <text x="980" y="20" text-anchor="middle" fill="#E2E8F0">Zero Copy · Closed IP</text>
+    <text x="980" y="20" text-anchor="middle" fill="#E2E8F0">Braille History · EN/ES</text>
   </g>
 </svg>
