@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="DiskGuard v0.2.0 Banner" width="100%" />
+<img src="assets/hero-banner.svg" alt="DiskGuard v0.2.0 Banner" width="100%" />
 
 <br/><br/>
 

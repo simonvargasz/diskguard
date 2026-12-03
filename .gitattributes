@@ -9,3 +9,7 @@
 *.svg text eol=lf
 *.bat text eol=crlf
 *.ps1 text eol=crlf
+
+# Exclude installer helper scripts and visual assets from GitHub Linguist language bar
+scripts/* linguist-vendored
+assets/* linguist-documentation
