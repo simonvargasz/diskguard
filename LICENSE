@@ -1,0 +1,76 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Simon Vargas (simonvargasz). All Rights Reserved.
+
+1. EXCLUSIVE OWNERSHIP AND GENERAL PROHIBITION
+This software, including its source code, architecture, algorithms, workflows,
+user interface layouts, visual assets, icons, logos, documentation, schemas,
+and underlying design and concept (collectively, the "Software"), is the sole
+and exclusive proprietary property of Simon Vargas ("Copyright Holder").
+
+EXCEPT AS EXPRESSLY PERMITTED IN SECTION 2 BELOW, NO LICENSE OR RIGHT OF ANY
+KIND IS GRANTED BY THIS DOCUMENT OR BY THE PUBLIC VISIBILITY OF THIS REPOSITORY.
+
+Without prior express written permission signed by the Copyright Holder, you
+are STRICTLY PROHIBITED from engaging in any of the following actions, in whole
+or in part, directly or indirectly, for commercial or non-commercial purposes:
+  (a) Copying, duplicating, cloning for reuse, mirroring, or reproducing the
+      Software, its architecture, or its underlying concept/design;
+  (b) Downloading, compiling, installing, running, or deploying the Software or
+      any fork thereof for independent personal, internal, or production use;
+  (c) Modifying, adapting, translating, reverse-engineering, decompiling, or
+      creating standalone, competing, or independent derivative works based
+      upon the Software;
+  (d) Distributing, redistributing, publishing, hosting externally, selling,
+      leasing, renting, lending, or sublicensing the Software or any fork;
+  (e) Incorporating any portion of the Software or its design into another
+      product, library, tool, service, or codebase.
+
+2. LIMITED EXCEPTION FOR GITHUB FORKS AND PULL REQUEST CONTRIBUTIONS
+Notwithstanding Section 1, the Copyright Holder grants a strictly limited,
+non-exclusive, revocable permission SOLELY to:
+  (a) Fork this repository on GitHub (github.com/simonvargasz/diskguard), and
+  (b) Clone, compile, run, and test that fork locally EXCLUSIVELY to the
+      extent strictly necessary to develop, verify, and submit Pull Requests
+      to `simonvargasz/diskguard` for review by the Copyright Holder.
+
+This limited exception grants NO right whatsoever to use, execute in
+production, distribute, publish independently, commercialize, or retain a fork
+for any purpose other than contributing improvements back to the upstream
+repository under the Copyright Holder's review.
+
+3. CONTRIBUTION REVIEW AND OWNERSHIP OF PULL REQUESTS
+All Pull Requests are reviewed and accepted or rejected at the sole discretion
+of the Copyright Holder. By submitting any Pull Request, patch, or suggestion
+to this repository, you affirm that your contribution is original (or that
+you hold all rights to submit it) and you hereby grant to Simon Vargas a
+perpetual, irrevocable, worldwide, royalty-free, transferable, exclusive
+license (and full ownership assignment where permitted by applicable law) to
+use, modify, integrate, maintain, and retain exclusive proprietary rights over
+your contribution as part of DiskGuard under the terms of this License.
+
+4. STRICT PROHIBITION ON SCRAPING AND AI / ML TRAINING
+You are strictly prohibited from scraping, crawling, harvesting, indexing,
+ingesting, or utilizing any part of the Software or this repository to train,
+fine-tune, validate, evaluate, benchmark, or prompt-engineer any artificial
+intelligence model, machine learning system, or code-generation dataset
+without prior express written authorization from the Copyright Holder.
+
+5. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM ANY ACCESS TO OR USE OF THE SOFTWARE.
+
+6. LICENSING INQUIRIES
+For commercial licensing or written permission requests, contact:
+Simon Vargas — simon.vargas@usm.cl
+
+------------------------------------------------------------------------------
+AVISO INFORMATIVO EN ESPAÑOL (prevalece el texto legal en inglés anterior):
+Todos los derechos reservados. Queda estrictamente prohibido copiar, duplicar,
+reproducir, comercializar o reutilizar este código, arquitectura o concepto, así
+como crear proyectos independientes o entrenar sistemas de IA/ML con este
+repositorio sin autorización escrita del titular. Se autoriza únicamente hacer
+fork en GitHub y compilar/probar localmente con el fin exclusivo de enviar Pull
+Requests al repositorio oficial bajo revisión y aprobación del autor.

@@ -1,0 +1,20 @@
+name: Feature Suggestion
+description: Suggest an improvement or diagnostic capability for DiskGuard
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Share an idea for DiskGuard. Note that this repository is proprietary (`All Rights Reserved` — see `LICENSE`).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use Case
+      description: What storage, I/O, or diagnostic scenario does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior
+      description: Keep in mind DiskGuard's strict neutrality policy and 0% .NET architecture.

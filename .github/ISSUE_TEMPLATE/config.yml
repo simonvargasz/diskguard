@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security & Vulnerability Reporting
+    url: mailto:simon.vargas@usm.cl
+    about: Report path-validation or security issues privately (see SECURITY.md)

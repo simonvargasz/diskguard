@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a reproducible bug in DiskGuard
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reporting an issue. Remember that DiskGuard is proprietary software (`All Rights Reserved` — see `LICENSE`).
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11 / 10
+        - Linux (native)
+        - WSL2 (Ubuntu / other)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DiskGuard Version
+      placeholder: e.g. v0.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Run `diskguard ...`
+        2. Observe ...

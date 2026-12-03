@@ -1,0 +1,26 @@
+# Build outputs & binaries
+/target/
+**/*.rs.bk
+*.exe
+*.pdb
+*.dll
+*.so
+*.dylib
+
+# Machine-local Windows gnullvm import libs
+.cargo/gnullvm-libs/
+
+# Runtime logs, configs & telemetry artifacts
+*.jsonl
+*.log
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local-only planning docs
+BACKLOG.md

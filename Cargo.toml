@@ -1,0 +1,34 @@
+[package]
+name = "diskguard"
+version = "0.2.0"
+edition = "2021"
+authors = ["Simon Vargas <simon.vargas@usm.cl>"]
+description = "Cross-platform (Windows & Linux) SSD margin guardian, interactive mouse-first TUI, and AI-ready CLI/MCP disk analyzer"
+license-file = "LICENSE"
+publish = false
+repository = "https://github.com/simonvargasz/diskguard"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.28"
+dirs = "6"
+ratatui = "0.29"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sysinfo = "0.33"
+thiserror = "2"
+toml = "0.8"
+
+[target.'cfg(unix)'.dependencies]
+trash = "5"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_UI_Shell",
+] }
