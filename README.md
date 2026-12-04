@@ -17,6 +17,7 @@ Cross-platform SSD margin guardian, deduplicated storage analyzer, real-time dis
 hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 12-tool AI MCP server.
 </h3>
 
+[Promo](#-diskguard-promo) ·
 [Installation](#-installation--portable-release) ·
 [Highlights](#-highlights) ·
 [7 TUI Tabs](#-7-interactive-tui-tabs) ·
@@ -33,6 +34,18 @@ hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 1
 > [!CAUTION]
 > **PROPRIETARY SOFTWARE — ALL RIGHTS RESERVED.**
 > Unauthorized copying, modification, redistribution, independent reuse, or AI/ML training of this code, architecture, or concept is strictly prohibited. Execution of unmodified official release binaries is permitted solely for personal use, and GitHub **forks & Pull Requests** are allowed exclusively to propose upstream improvements for owner review; see [`LICENSE`](LICENSE).
+
+---
+
+<div align="center">
+
+### ◈ DiskGuard Promo
+
+[![DiskGuard Promo](assets/diskguard-promo.webp)](https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4)
+
+<sub>Click the preview to watch/download the <b>Full HD 1080p MP4 with audio (59.5s)</b> · <a href="https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4"><code>DiskGuard-Promo.mp4</code></a></sub>
+
+</div>
 
 ---
 
