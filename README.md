@@ -41,9 +41,15 @@ hardware diagnostics suite, interactive Braille timeline, mouse-first TUI, and 1
 
 ### ◈ DiskGuard Promo
 
-[![DiskGuard Promo](assets/diskguard-promo.webp)](https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4)
+[![DiskGuard Promo — Watch on YouTube](assets/diskguard-promo.webp)](https://www.youtube.com/watch?v=LweQURiZ9bg)
 
-<sub>Click the preview to watch/download the <b>Full HD 1080p MP4 with audio (59.5s)</b> · <a href="https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4"><code>DiskGuard-Promo.mp4</code></a></sub>
+<br/>
+
+[![Watch on YouTube](https://img.shields.io/badge/YouTube-Watch%20Full%20HD%20Promo%20with%20Audio-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=LweQURiZ9bg)
+&nbsp;
+[![Download MP4](https://img.shields.io/badge/Release%20v0.2.0-DiskGuard--Promo.mp4-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4)
+
+<sub>Animated preview plays inline automatically · Click to watch on <a href="https://www.youtube.com/watch?v=LweQURiZ9bg"><b>YouTube (1080p + audio)</b></a> or download <a href="https://github.com/simonvargasz/diskguard/releases/download/v0.2.0/DiskGuard-Promo.mp4"><code>DiskGuard-Promo.mp4</code></a></sub>
 
 </div>
 
